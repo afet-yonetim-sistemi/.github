@@ -1,8 +1,8 @@
 # ⛰️ **Afet Yönetim Sistemi**
 
-Afet Yönetim Sistemi, afet bölgelerinde gönüllü yönetimini ve yardım koordinasyonunu sağlayan bir platformdur. Amacımız, afet sırasında ve sonrasında gönüllülerin etkin bir şekilde organize edilmesi ve yardım faaliyetlerinin doğru ve güvenli bir şekilde gerçekleştirilmesidir. Bu platform sayesinde, afet sonrası yardımların hızlı ve etkili bir şekilde ihtiyaç sahiplerine ulaşması sağlanacaktır.
+**Afet Yönetim Sistemi (AYS)**, **tamamen açık kaynak kodlu** olarak geliştirilen bir platformdur. **Afet öncesi ve sonrası** gönüllü yönetimini ve operasyonel süreçleri **daha verimli ve erişilebilir hale getirmeyi** amaçlar. AYS, afet sırasında ve sonrasında gönüllülerin etkin bir şekilde organize olmasını sağlar ve operasyonel süreçlerin **daha güvenli ve verimli bir şekilde yürütülmesine** olanak tanır. Böylece, **afet yönetim süreçlerinin daha sistemli ve organize bir yapıya kavuşmasını** hedefler.
 
-Platformumuz aynı zamanda kurumların doğrudan etkileşimde bulunabilecekleri açık bir yapı sunmaktadır. Kurumlar bu platforma dahil olarak, nitelikli gönüllü portföylerine erişebilir ve etkinlikler sonrası değerlendirme yapabilirler. Bu sayede, afet yönetim süreçlerinde daha etkin ve organize bir yapı oluşturulması hedeflenmektedir.
+AYS, aynı zamanda **kâr amacı gütmeyen kuruluşların** doğrudan etkileşim kurabileceği **açık bir yapı** sunar. Kurumlar, bu platforma dahil olarak **nitelikli gönüllü portföylerine** erişir ve **etkinlik sonrası değerlendirme süreçleri** gibi operasyonel işlerini daha etkin ve düzenli bir şekilde yürütür.
 
 ## 🚀 Katkı Sağlamak İstiyorum
 
@@ -21,9 +21,9 @@ Birlikte daha güçlü ve hazırlıklı bir toplum oluşturmak için siz de katk
 
 # ⛰️ **Disaster Management System**
 
-The Disaster Management System is a platform designed to manage volunteers and coordinate aid efforts in disaster areas. Our goal is to organize volunteers effectively during and after disasters and ensure that aid activities are conducted safely and efficiently. Through this platform, post-disaster aid will reach those in need quickly and effectively.
+The **Disaster Management System (DMS)** is a **fully open-source** platform designed to make **volunteer management** and **operational processes** more efficient and accessible **before and after disasters**. DMS ensures that volunteers are effectively organized during and after disasters while enabling **operational processes to be carried out more securely and efficiently**. In this way, it aims to establish **a more systematic and structured disaster management process**.
 
-Our platform also offers an open structure where organizations can directly interact. Organizations can join this platform, access qualified volunteer portfolios, and conduct evaluations after events. This enables a more efficient and organized structure in disaster management processes.
+**DMS** also provides an **open structure** where **non-profit organizations** can engage directly. By joining this platform, organizations **gain access to a qualified volunteer network** and **manage operational tasks such as post-event evaluation processes** more effectively and in an organized manner.
 
 ## 🚀 I Want to Contribute
 
