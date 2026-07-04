@@ -52,10 +52,13 @@ Join us in building a stronger and more prepared community!
 - **React**
 - **TypeScript**
 - **Next.js**
+- **Docker**
 
 ### DevOps
-- **AWS | Amazon Web Services**
+- **Ubuntu Virtual Machines (VM)**
 - **Terminal Skills**
+- **NGINX**
+- **CloudFlare**
 
 ### UI/UX Design
 - **Figma**
